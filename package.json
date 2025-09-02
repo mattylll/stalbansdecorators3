@@ -1,0 +1,45 @@
+{
+  "name": "luxury-decorators-website",
+  "version": "1.0.0",
+  "description": "High-performance luxury commercial decorators website with modern architecture",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "optimize:images": "imagemin 'images/*.{jpg,jpeg,png}' --out-dir='dist/images'",
+    "analyze": "vite-bundle-visualizer",
+    "lighthouse": "lighthouse http://localhost:3000 --output html --output-path ./lighthouse-report.html",
+    "serve": "http-server dist -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "vite-plugin-compression": "^0.5.1",
+    "vite-plugin-pwa": "^0.17.0",
+    "vite-plugin-imagemin": "^0.6.1",
+    "@vitejs/plugin-legacy": "^5.0.0",
+    "terser": "^5.24.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "cssnano": "^6.0.0",
+    "imagemin-cli": "^7.0.0",
+    "imagemin-mozjpeg": "^10.0.0",
+    "imagemin-pngquant": "^9.0.0",
+    "imagemin-webp": "^8.0.0",
+    "lighthouse": "^11.0.0",
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {
+    "lazysizes": "^5.3.2"
+  },
+  "keywords": [
+    "luxury",
+    "decorators",
+    "painters",
+    "commercial",
+    "st-albans",
+    "hertfordshire"
+  ],
+  "author": "Herts Decorators",
+  "license": "MIT"
+}

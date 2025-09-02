@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Painters & Decorators St Albans | Premium Commercial & Residential Services</title>
+    <meta name="description" content="Elite painters and decorators in St Albans. Luxury commercial and residential painting services with meticulous attention to detail. Free consultations for discerning clients.">
+    
+    <!-- Performance Optimizations -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="app.js" as="script">
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Luxury Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Modern CSS Architecture -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Critical Inline Styles -->
+    <style>
+        /* Critical above-the-fold styles */
+        body { margin: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+        .loading-screen { position: fixed; inset: 0; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); z-index: 10000; display: flex; align-items: center; justify-content: center; transition: opacity 0.5s; }
+        .loading-spinner { width: 60px; height: 60px; border: 4px solid rgba(255,255,255,0.3); border-top-color: white; border-radius: 50%; animation: spin 1s linear infinite; }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    </style>
+    
+    <!-- Enhanced Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://hertsdecorators.com/#business",
+          "name": "Herts Decorators",
+          "description": "Luxury painters and decorators specializing in high-end commercial and residential properties in St Albans",
+          "url": "https://hertsdecorators.com",
+          "telephone": "+441582787224",
+          "email": "info@hertsdecorators.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "St Albans",
+            "addressRegion": "Hertfordshire",
+            "postalCode": "AL1",
+            "addressCountry": "GB"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 51.7519,
+            "longitude": -0.3368
+          },
+          "image": "https://hertsdecorators.com/images/logo.jpg",
+          "priceRange": "$$$",
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "08:00",
+            "closes": "18:00"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "312"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://hertsdecorators.com/#service",
+          "serviceType": "Luxury Painting and Decorating",
+          "provider": {
+            "@id": "https://hertsdecorators.com/#business"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "St Albans"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Painting and Decorating Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Commercial Interior Design & Decoration"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Luxury Residential Painting"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Heritage Property Restoration"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loading-screen" aria-hidden="true">
+        <div class="loading-spinner"></div>
+    </div>
+    
+    <!-- Skip to Content (Accessibility) -->
+    <a href="#main-content" class="visually-hidden">Skip to main content</a>
+    
+    <!-- Luxury Header with Glass Morphism -->
+    <header class="header" role="banner">
+        <div class="container header__content">
+            <div class="header__logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" style="margin-right: 10px; vertical-align: middle;">
+                    <defs>
+                        <linearGradient id="logo-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="40" height="40" rx="8" fill="url(#logo-gradient)"/>
+                    <text x="50%" y="50%" text-anchor="middle" dy=".3em" fill="white" font-family="Playfair Display" font-size="20" font-weight="700">HD</text>
+                </svg>
+                <span style="font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700;">Herts Decorators</span>
+            </div>
+            <nav class="header__nav" role="navigation" aria-label="Main navigation">
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#process" class="nav-link">Process</a>
+                <a href="#testimonials" class="nav-link hide-mobile">Reviews</a>
+                <a href="tel:01582787224" class="btn btn--luxury" aria-label="Call for free quote">
+                    <span>Get Instant Quote</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Hero Section with Parallax Layers -->
+    <section class="hero parallax-container" id="hero" role="banner">
+        <div class="hero__background parallax-layer parallax-layer--back" aria-hidden="true"></div>
+        <div class="hero__content container">
+            <div class="animate animate--fade">
+                <h1 class="hero__title">
+                    <span style="display: block; font-size: 1.2rem; font-weight: 300; letter-spacing: 0.3em; margin-bottom: 1rem; opacity: 0.9;">LUXURY PAINTING & DECORATING</span>
+                    Elite Commercial Decorators<br>
+                    <span style="background: linear-gradient(90deg, #d4af37 0%, #f4e4bc 50%, #d4af37 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">in St Albans</span>
+                </h1>
+                <p class="hero__subtitle">Transforming Prestigious Properties with Meticulous Craftsmanship Since 2004</p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+                    <a href="#contact" class="btn btn--luxury">Schedule Consultation</a>
+                    <a href="#portfolio" class="btn btn--outline">View Portfolio</a>
+                </div>
+                <!-- Trust Indicators -->
+                <div style="display: flex; gap: 3rem; justify-content: center; margin-top: 3rem; flex-wrap: wrap;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; font-weight: 700; color: #d4af37;">500+</div>
+                        <div style="font-size: 0.9rem; opacity: 0.8;">Projects Completed</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; font-weight: 700; color: #d4af37;">20+</div>
+                        <div style="font-size: 0.9rem; opacity: 0.8;">Years Experience</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; font-weight: 700; color: #d4af37;">4.9★</div>
+                        <div style="font-size: 0.9rem; opacity: 0.8;">Client Rating</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        
+        <!-- Bento Grid Introduction Section -->
+        <section class="container" style="padding: 4rem 1rem;">
+            <div class="bento-grid">
+                <!-- Featured Welcome Card -->
+                <div class="bento-item bento-item--featured animate animate--scale" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%); color: white; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: -50%; right: -10%; width: 300px; height: 300px; background: radial-gradient(circle, rgba(212,175,55,0.1) 0%, transparent 70%); pointer-events: none;"></div>
+                    <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1.5rem;">Welcome to Excellence</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.9; margin-bottom: 2rem;">
+                        At Herts Decorators, we don't just paint walls – we craft environments that inspire. 
+                        Our team of master craftsmen brings two decades of expertise to every project, 
+                        transforming commercial and residential spaces throughout St Albans with unparalleled attention to detail.
+                    </p>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+                        <div>
+                            <div style="font-size: 0.9rem; opacity: 0.7; margin-bottom: 0.5rem;">Certification</div>
+                            <div style="font-size: 1.1rem; font-weight: 600;">City & Guilds Qualified</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 0.9rem; opacity: 0.7; margin-bottom: 0.5rem;">Insurance</div>
+                            <div style="font-size: 1.1rem; font-weight: 600;">£5M Public Liability</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 0.9rem; opacity: 0.7; margin-bottom: 0.5rem;">Guarantee</div>
+                            <div style="font-size: 1.1rem; font-weight: 600;">5 Year Warranty</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quality Promise Card -->
+                <div class="bento-item bento-item--tall animate animate--slide-left animate--stagger-1">
+                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                        <svg width="30" height="30" fill="white" viewBox="0 0 24 24">
+                            <path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/>
+                        </svg>
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Our Quality Promise</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid rgba(0,0,0,0.05);">✓ Meticulous preparation for flawless finishes</li>
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid rgba(0,0,0,0.05);">✓ Premium materials from trusted brands</li>
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid rgba(0,0,0,0.05);">✓ Clean, professional workmanship</li>
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid rgba(0,0,0,0.05);">✓ Transparent pricing with no hidden costs</li>
+                        <li style="padding: 0.75rem 0;">✓ Complete satisfaction guaranteed</li>
+                    </ul>
+                </div>
+                
+                <!-- Quick Stats Cards -->
+                <div class="bento-item animate animate--scale animate--stagger-2" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+                    <div style="font-size: 3rem; font-weight: 700; margin-bottom: 0.5rem;">98%</div>
+                    <div style="font-size: 1.1rem; opacity: 0.9;">Client Satisfaction Rate</div>
+                    <div style="font-size: 0.9rem; opacity: 0.7; margin-top: 1rem;">Based on 300+ verified reviews</div>
+                </div>
+                
+                <div class="bento-item animate animate--scale animate--stagger-3" style="background: linear-gradient(135deg, #d4af37 0%, #cd7f32 100%); color: white;">
+                    <div style="font-size: 3rem; font-weight: 700; margin-bottom: 0.5rem;">24hr</div>
+                    <div style="font-size: 1.1rem; opacity: 0.9;">Quote Response Time</div>
+                    <div style="font-size: 0.9rem; opacity: 0.7; margin-top: 1rem;">Fast, detailed estimates</div>
+                </div>
+                
+                <!-- CTA Card -->
+                <div class="bento-item bento-item--wide animate animate--slide-right animate--stagger-4" style="background: #f8f9fa; border: 2px solid #667eea;">
+                    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+                        <div>
+                            <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #667eea;">Ready to Transform Your Space?</h3>
+                            <p style="color: #666;">Get a free consultation with our design experts today</p>
+                        </div>
+                        <a href="tel:01582787224" class="btn btn--primary">Call 01582 787224</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Services Section with Modern Cards -->
+        <section id="services" class="container" style="padding: 4rem 1rem;">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <h2 style="font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 1rem;">Our Premium Services</h2>
+                <p style="font-size: 1.2rem; color: #666; max-width: 600px; margin: 0 auto;">Comprehensive painting and decorating solutions tailored to luxury commercial and residential properties</p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem;">
+                <!-- Service Card 1 -->
+                <div class="service-card animate">
+                    <div class="service-card__icon">🏢</div>
+                    <h3 class="service-card__title">Commercial Excellence</h3>
+                    <p class="service-card__description">Transform your business environment with our premium commercial decorating services. From boutique offices to luxury retail spaces, we deliver impeccable finishes that reflect your brand's prestige.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: 1rem;">
+                        <li style="padding: 0.5rem 0; color: #666;">• Office refurbishments</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Retail space design</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Restaurant & hotel decoration</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Minimal business disruption</li>
+                    </ul>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="service-card animate">
+                    <div class="service-card__icon">🏛️</div>
+                    <h3 class="service-card__title">Heritage Restoration</h3>
+                    <p class="service-card__description">Specializing in period properties and listed buildings, we combine traditional craftsmanship with modern techniques to preserve architectural heritage while meeting contemporary standards.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: 1rem;">
+                        <li style="padding: 0.5rem 0; color: #666;">• Listed building expertise</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Period-appropriate techniques</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Lime plaster restoration</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Conservation-grade materials</li>
+                    </ul>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="service-card animate">
+                    <div class="service-card__icon">🏡</div>
+                    <h3 class="service-card__title">Luxury Residential</h3>
+                    <p class="service-card__description">Create your dream living space with our bespoke residential services. From contemporary penthouses to traditional family homes, we bring your vision to life with exceptional attention to detail.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: 1rem;">
+                        <li style="padding: 0.5rem 0; color: #666;">• Interior design consultation</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Specialty finishes & effects</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Kitchen cabinet spraying</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Wallpaper installation</li>
+                    </ul>
+                </div>
+                
+                <!-- Service Card 4 -->
+                <div class="service-card animate">
+                    <div class="service-card__icon">🎨</div>
+                    <h3 class="service-card__title">Specialist Finishes</h3>
+                    <p class="service-card__description">Elevate your interiors with our exclusive range of specialist finishes. From Venetian plaster to metallic effects, we create unique textures and surfaces that define luxury.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: 1rem;">
+                        <li style="padding: 0.5rem 0; color: #666;">• Venetian & polished plaster</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Metallic & pearl finishes</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Faux effects & marbling</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Gilding & gold leaf</li>
+                    </ul>
+                </div>
+                
+                <!-- Service Card 5 -->
+                <div class="service-card animate">
+                    <div class="service-card__icon">🏗️</div>
+                    <h3 class="service-card__title">Exterior Excellence</h3>
+                    <p class="service-card__description">Protect and beautify your property's exterior with our comprehensive outdoor services. Using weather-resistant premium products, we ensure lasting beauty and protection.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: 1rem;">
+                        <li style="padding: 0.5rem 0; color: #666;">• Facade restoration</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Masonry painting</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Window & door finishing</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Weatherproofing treatments</li>
+                    </ul>
+                </div>
+                
+                <!-- Service Card 6 -->
+                <div class="service-card animate">
+                    <div class="service-card__icon">⚡</div>
+                    <h3 class="service-card__title">Rapid Response</h3>
+                    <p class="service-card__description">When time is critical, our rapid response team delivers exceptional results within tight deadlines. Perfect for commercial spaces requiring minimal downtime.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: 1rem;">
+                        <li style="padding: 0.5rem 0; color: #666;">• 24-hour emergency service</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Weekend & evening work</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Fast-track projects</li>
+                        <li style="padding: 0.5rem 0; color: #666;">• Minimal disruption guaranteed</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Process Section -->
+        <section id="process" style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); padding: 4rem 1rem;">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 3rem;">
+                    <h2 style="font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 1rem;">Our Proven Process</h2>
+                    <p style="font-size: 1.2rem; color: #666; max-width: 600px; margin: 0 auto;">A systematic approach to delivering exceptional results, every time</p>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                    <!-- Process Step 1 -->
+                    <div class="animate animate--fade animate--stagger-1" style="text-align: center;">
+                        <div style="width: 80px; height: 80px; margin: 0 auto 1rem; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); font-size: 2rem; color: #667eea; font-weight: 700;">1</div>
+                        <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Consultation</h3>
+                        <p style="color: #666;">Detailed discussion of your requirements, vision, and budget</p>
+                    </div>
+                    
+                    <!-- Process Step 2 -->
+                    <div class="animate animate--fade animate--stagger-2" style="text-align: center;">
+                        <div style="width: 80px; height: 80px; margin: 0 auto 1rem; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); font-size: 2rem; color: #667eea; font-weight: 700;">2</div>
+                        <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Design & Planning</h3>
+                        <p style="color: #666;">Color schemes, material selection, and project timeline</p>
+                    </div>
+                    
+                    <!-- Process Step 3 -->
+                    <div class="animate animate--fade animate--stagger-3" style="text-align: center;">
+                        <div style="width: 80px; height: 80px; margin: 0 auto 1rem; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); font-size: 2rem; color: #667eea; font-weight: 700;">3</div>
+                        <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Preparation</h3>
+                        <p style="color: #666;">Meticulous surface preparation for perfect results</p>
+                    </div>
+                    
+                    <!-- Process Step 4 -->
+                    <div class="animate animate--fade animate--stagger-4" style="text-align: center;">
+                        <div style="width: 80px; height: 80px; margin: 0 auto 1rem; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); font-size: 2rem; color: #667eea; font-weight: 700;">4</div>
+                        <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Execution</h3>
+                        <p style="color: #666;">Expert application with attention to every detail</p>
+                    </div>
+                    
+                    <!-- Process Step 5 -->
+                    <div class="animate animate--fade animate--stagger-5" style="text-align: center;">
+                        <div style="width: 80px; height: 80px; margin: 0 auto 1rem; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); font-size: 2rem; color: #d4af37; font-weight: 700;">✓</div>
+                        <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Final Inspection</h3>
+                        <p style="color: #666;">Quality assurance and client satisfaction guarantee</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="container" style="padding: 4rem 1rem;">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <h2 style="font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 1rem;">Client Testimonials</h2>
+                <p style="font-size: 1.2rem; color: #666;">What our clients say about working with us</p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem;">
+                <!-- Testimonial 1 -->
+                <div class="testimonial animate animate--slide-left">
+                    <div class="testimonial__content">
+                        "Exceptional service from start to finish. The team transformed our office space beyond our expectations. The attention to detail and professionalism were outstanding."
+                    </div>
+                    <div class="testimonial__author">
+                        <div class="testimonial__avatar"></div>
+                        <div>
+                            <div class="testimonial__name">Sarah Mitchell</div>
+                            <div class="testimonial__role">CEO, Mitchell & Associates</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial animate animate--slide-right">
+                    <div class="testimonial__content">
+                        "Herts Decorators restored our Grade II listed property with incredible skill and sensitivity. Their knowledge of period techniques is unmatched in the area."
+                    </div>
+                    <div class="testimonial__author">
+                        <div class="testimonial__avatar"></div>
+                        <div>
+                            <div class="testimonial__name">James Thornton</div>
+                            <div class="testimonial__role">Property Developer</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial animate animate--slide-left">
+                    <div class="testimonial__content">
+                        "The Venetian plaster finish in our restaurant is absolutely stunning. Customers constantly compliment the ambiance. Worth every penny!"
+                    </div>
+                    <div class="testimonial__author">
+                        <div class="testimonial__avatar"></div>
+                        <div>
+                            <div class="testimonial__name">Marco Rossini</div>
+                            <div class="testimonial__role">Restaurant Owner</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 4rem 1rem;">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 3rem;">
+                    <h2 style="font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 1rem;">Get Your Free Consultation</h2>
+                    <p style="font-size: 1.2rem; opacity: 0.9;">Transform your space with St Albans' premier decorating specialists</p>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem; max-width: 800px; margin: 0 auto;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; margin-bottom: 1rem;">📞</div>
+                        <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Call Us</h3>
+                        <a href="tel:01582787224" style="color: white; font-size: 1.2rem; font-weight: 600;">01582 787224</a>
+                        <p style="opacity: 0.8; margin-top: 0.5rem;">Mon-Sat: 8am-6pm</p>
+                    </div>
+                    
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; margin-bottom: 1rem;">📧</div>
+                        <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Email Us</h3>
+                        <a href="mailto:info@hertsdecorators.com" style="color: white; font-size: 1.2rem;">info@hertsdecorators.com</a>
+                        <p style="opacity: 0.8; margin-top: 0.5rem;">24hr response time</p>
+                    </div>
+                    
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; margin-bottom: 1rem;">📍</div>
+                        <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Service Area</h3>
+                        <p style="font-size: 1.1rem;">St Albans & Hertfordshire</p>
+                        <p style="opacity: 0.8; margin-top: 0.5rem;">20 mile radius</p>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="tel:01582787224" class="btn btn--luxury" style="font-size: 1.2rem; padding: 1rem 2rem;">
+                        Get Your Free Quote Now
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Areas Covered -->
+        <section class="container" style="padding: 3rem 1rem;">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h3 style="font-family: 'Playfair Display', serif; font-size: 2rem;">Areas We Cover</h3>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; max-width: 900px; margin: 0 auto;">
+                <span style="background: #f8f9fa; padding: 0.5rem 1rem; border-radius: 20px;">St Albans City Centre</span>
+                <span style="background: #f8f9fa; padding: 0.5rem 1rem; border-radius: 20px;">Marshalswick</span>
+                <span style="background: #f8f9fa; padding: 0.5rem 1rem; border-radius: 20px;">Bernards Heath</span>
+                <span style="background: #f8f9fa; padding: 0.5rem 1rem; border-radius: 20px;">Verulam</span>
+                <span style="background: #f8f9fa; padding: 0.5rem 1rem; border-radius: 20px;">Park Street</span>
+                <span style="background: #f8f9fa; padding: 0.5rem 1rem; border-radius: 20px;">Chiswell Green</span>
+                <span style="background: #f8f9fa; padding: 0.5rem 1rem; border-radius: 20px;">London Colney</span>
+                <span style="background: #f8f9fa; padding: 0.5rem 1rem; border-radius: 20px;">Harpenden</span>
+                <span style="background: #f8f9fa; padding: 0.5rem 1rem; border-radius: 20px;">Redbourn</span>
+                <span style="background: #f8f9fa; padding: 0.5rem 1rem; border-radius: 20px;">Wheathampstead</span>
+                <span style="background: #f8f9fa; padding: 0.5rem 1rem; border-radius: 20px;">Sandridge</span>
+                <span style="background: #f8f9fa; padding: 0.5rem 1rem; border-radius: 20px;">Bricket Wood</span>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer style="background: #1a1a1a; color: white; padding: 3rem 1rem; text-align: center;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 2rem;">
+                <div>
+                    <h4 style="margin-bottom: 1rem;">About Herts Decorators</h4>
+                    <p style="opacity: 0.8; font-size: 0.9rem;">Premium painting and decorating services for discerning clients in St Albans and Hertfordshire. Excellence in every brushstroke.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1rem;">Quick Links</h4>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                        <a href="#services" style="color: #a3a3a3; text-decoration: none;">Our Services</a>
+                        <a href="#portfolio" style="color: #a3a3a3; text-decoration: none;">Portfolio</a>
+                        <a href="#testimonials" style="color: #a3a3a3; text-decoration: none;">Reviews</a>
+                        <a href="#contact" style="color: #a3a3a3; text-decoration: none;">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1rem;">Certifications</h4>
+                    <p style="opacity: 0.8; font-size: 0.9rem;">City & Guilds Qualified<br>
+                    TrustMark Registered<br>
+                    £5M Public Liability Insurance<br>
+                    Member of PDA</p>
+                </div>
+            </div>
+            <div style="border-top: 1px solid #333; padding-top: 2rem; margin-top: 2rem;">
+                <p style="opacity: 0.6; font-size: 0.9rem;">© 2024 Herts Decorators. All rights reserved. | <a href="/privacy" style="color: #a3a3a3;">Privacy Policy</a> | <a href="/terms" style="color: #a3a3a3;">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Load JavaScript -->
+    <script src="app.js" defer></script>
+    
+    <!-- Quick Loading Screen Removal -->
+    <script>
+        window.addEventListener('load', function() {
+            const loadingScreen = document.getElementById('loading-screen');
+            if (loadingScreen) {
+                loadingScreen.style.opacity = '0';
+                setTimeout(() => {
+                    loadingScreen.style.display = 'none';
+                }, 500);
+            }
+        });
+    </script>
+</body>
+</html>
